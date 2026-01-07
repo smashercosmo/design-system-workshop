@@ -6,21 +6,23 @@ type Props = {
   paddingInline?: string;
   borderRadius?: string;
   children: ReactNode;
-}
+};
 
 export function ButtonEnhancer(props: Props) {
-  const { children, inlineSize, blockSize, paddingInline, borderRadius } = props;
+  const { children, inlineSize, blockSize, paddingInline, borderRadius } =
+    props;
   return (
-    <div
-      style={{
-        display: "contents",
-        "--button-inline-size": blockSize,
-        "--button-block-size": inlineSize,
-        "--button-padding-inline": paddingInline,
-        "--button-border-radius": borderRadius,
-      }}
-    >
+    <div>
       {children}
+      <style>
+        {`@scope {
+           display: contents;
+           --button-block-size: ${blockSize};
+           --button-inline-size: ${inlineSize};
+           --button-padding-inline: ${paddingInline};
+           --button-border-radius: ${borderRadius};
+         }`}
+      </style>
     </div>
   );
 }
