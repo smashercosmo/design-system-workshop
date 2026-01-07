@@ -1,0 +1,66 @@
+.root {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  user-select: none;
+  white-space: nowrap;
+  position: relative;
+  text-decoration: none;
+  overflow: hidden;
+  border: none;
+  justify-content: center;
+  border-radius: 0.25rem;
+}
+
+.small {
+  block-size: 1.5rem;
+  min-inline-size: 1.5rem;
+  padding-inline: 0.5rem;
+}
+
+.medium {
+  block-size: 2rem;
+  min-inline-size: 2rem;
+  padding-inline: 1rem;
+}
+
+.large {
+  block-size: 3rem;
+  min-inline-size: 3rem;
+  padding-inline: 1.5rem;
+}
+
+.content {
+  inline-size: auto;
+}
+
+.root:not(
+  [data-disabled],
+  [data-hovered],
+  [data-focused],
+  [data-pressed],
+  [data-focus-visible]
+) {
+  background-color: var(--colors-grey-200);
+  color: var(--colors-grey-1000);
+}
+
+.root:not([data-disabled]):is(
+    [data-hovered],
+    [data-focused],
+    [data-pressed],
+    [data-focus-visible]
+  ) {
+  background-color: var(--colors-grey-300);
+  color: var(--colors-grey-1000);
+}
+
+.root:not([data-disabled]) {
+  cursor: pointer;
+}
+
+.root[data-disabled] {
+  cursor: not-allowed;
+  color: var(--colors-grey-500);
+  background-color: var(--colors-grey-200);
+}
