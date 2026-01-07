@@ -1,4 +1,14 @@
 .root {
+  --button-block-size: inherit;
+  --button-inline-size: inherit;
+  --button-padding-inline: inherit;
+  --button-border-radius: inherit;
+
+  --button-block-size-default: inherit;
+  --button-inline-size-default: inherit;
+  --button-padding-inline-default: inherit;
+  --button-border-radius-default: 0.25rem;
+
   flex: none;
   display: inline-flex;
   align-items: center;
@@ -9,25 +19,35 @@
   overflow: hidden;
   border: none;
   justify-content: center;
-  border-radius: 0.25rem;
+
+  border-radius: var(
+    --button-border-radius,
+    var(--button-border-radius-default)
+  );
+  block-size: var(--button-block-size, var(--button-block-size-default));
+  min-inline-size: var(--button-inline-size, var(--button-inline-size-default));
+  padding-inline: var(
+    --button-padding-inline,
+    var(--button-padding-inline-default)
+  );
 }
 
 .small {
-  block-size: 1.5rem;
-  min-inline-size: 1.5rem;
-  padding-inline: 0.5rem;
+  --button-block-size-default: 1.5rem;
+  --button-inline-size-default: 1.5rem;
+  --button-padding-inline-default: 0.5rem;
 }
 
 .medium {
-  block-size: 2rem;
-  min-inline-size: 2rem;
-  padding-inline: 1rem;
+  --button-block-size-default: 2rem;
+  --button-inline-size-default: 2rem;
+  --button-padding-inline-default: 1rem;
 }
 
 .large {
-  block-size: 3rem;
-  min-inline-size: 3rem;
-  padding-inline: 1.5rem;
+  --button-block-size-default: 3rem;
+  --button-inline-size-default: 3rem;
+  --button-padding-inline-default: 1.5rem;
 }
 
 .content {

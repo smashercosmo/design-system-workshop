@@ -65,6 +65,11 @@
   justify-content: center;
   align-self: center;
   padding-inline: 0.25rem;
+
+  --button-block-size: 1.25rem;
+  --button-inline-size: 1.25rem;
+  --button-padding-inline: 0;
+  --button-border-radius: 0.125rem;
 }
 
 .adornment:first-child {
