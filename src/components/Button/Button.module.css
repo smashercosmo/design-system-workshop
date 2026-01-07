@@ -12,6 +12,13 @@
   border-radius: 0.25rem;
 }
 
+.tiny {
+  block-size: 1.25rem;
+  min-inline-size: 1.25rem;
+  border-radius: 0.125rem;
+  padding: 0;
+}
+
 .small {
   block-size: 1.5rem;
   min-inline-size: 1.5rem;

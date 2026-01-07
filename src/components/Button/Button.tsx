@@ -11,7 +11,7 @@ export type ButtonProps = Pick<
   AriaButtonProps,
   "onPress" | "isDisabled" | "type" | "slot"
 > & {
-    size?: "small" | "medium" | "large";
+    size?: "tiny" | "small" | "medium" | "large";
     children?: ReactNode;
   };
 
