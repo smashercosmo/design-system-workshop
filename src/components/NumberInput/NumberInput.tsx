@@ -29,13 +29,13 @@ export const NumberInput = forwardRef(
       <AriaNumberField {...props} className={styles.field}>
         <Group className={styles.group}>
           <div className={styles.adornment}>
-            <Button size="small" slot="decrement" aria-label="Decrease">
+            <Button size="small" slot="decrement" aria-label="Decrease" className={styles.button}>
               <AddIcon width="1rem" height="1rem" display="block" />
             </Button>
           </div>
           <AriaInput ref={ref} />
           <div className={styles.adornment}>
-            <Button size="small" slot="increment" aria-label="Increase">
+            <Button size="small" slot="increment" aria-label="Increase" style={{ blockSize: "1.25rem", minInlineSize: "1.25rem", borderRadius: "0.125rem", padding: 0 }}>
               <RemoveIcon width="1rem" height="1rem" display="block" />
             </Button>
           </div>

@@ -9,7 +9,7 @@ import styles from "./Button.module.css";
 
 export type ButtonProps = Pick<
   AriaButtonProps,
-  "onPress" | "isDisabled" | "type" | "slot"
+  "onPress" | "isDisabled" | "type" | "slot" | "className" | "style"
 > & {
     size?: "small" | "medium" | "large";
     children?: ReactNode;
@@ -17,7 +17,7 @@ export type ButtonProps = Pick<
 
 export const Button = forwardRef(
   (
-    { size = "medium", children, onPress, isDisabled, type, slot }: ButtonProps,
+    { size = "medium", children, onPress, isDisabled, type, slot, style, className }: ButtonProps,
     ref: ForwardedRef<HTMLButtonElement>
   ) => {
     return (
@@ -26,7 +26,8 @@ export const Button = forwardRef(
         slot={slot}
         onPress={onPress}
         isDisabled={isDisabled}
-        className={clsx(styles.root, styles[size])}
+        style={style}
+        className={clsx(styles.root, styles[size], className)}
         ref={ref}
       >
         <div className={styles.content}>{children}</div>
