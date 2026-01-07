@@ -9,18 +9,18 @@ type Props = {
 };
 
 export function ButtonEnhancer(props: Props) {
-  const { children, inlineSize, blockSize, paddingInline, borderRadius } =
-    props;
+  const { children, blockSize, inlineSize, paddingInline, borderRadius } = props;
+
   return (
     <div>
       {children}
       <style>
         {`@scope {
            display: contents;
-           --button-block-size: ${blockSize};
-           --button-inline-size: ${inlineSize};
-           --button-padding-inline: ${paddingInline};
-           --button-border-radius: ${borderRadius};
+           --button-block-size-external: ${blockSize};
+           --button-inline-size-external: ${inlineSize};
+           --button-padding-inline-external: ${paddingInline};
+           --button-border-radius-external: ${borderRadius};
          }`}
       </style>
     </div>
