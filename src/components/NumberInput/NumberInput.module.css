@@ -75,3 +75,9 @@
   grid-column: 3;
 }
 
+.adornment button {
+  block-size: 1.25rem;
+  min-inline-size: 1.25rem;
+  border-radius: 0.125rem;
+  padding: 0;
+}
