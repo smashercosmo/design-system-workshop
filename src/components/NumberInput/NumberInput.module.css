@@ -1,0 +1,77 @@
+.field {
+  display: contents;
+}
+
+.group {
+  flex: none;
+  display: grid;
+  grid-template-columns: minmax(auto, max-content) auto minmax(
+      auto,
+      max-content
+    );
+  align-items: baseline;
+  border-width: 1px;
+  border-radius: 0.25rem;
+  border-style: solid;
+}
+
+.group > input {
+  grid-column: 2;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 0.25rem;
+  block-size: 1.25rem;
+  text-align: center;
+}
+
+.group:not([data-disabled]) {
+  background-color: white;
+}
+
+.group:not([data-invalid], [data-hovered], [data-disabled]) {
+  border-color: var(--colors-grey-400);
+}
+
+.group[data-hovered]:not([data-invalid], [data-disabled]) {
+  border-color: var(--colors-grey-500);
+}
+
+.group[data-focus-within]:not(
+    [data-invalid],
+    :has(button[data-focus-visible])
+  ) {
+  outline: 2px solid var(--colors-brand-main);
+  border-color: var(--colors-brand-main);
+  outline-offset: -2px;
+}
+
+.group[data-disabled] {
+  border-color: var(--colors-grey-400);
+  background-color: var(--colors-grey-50);
+}
+
+.group:not([data-disabled]) :is(input, textarea) {
+  color: var(--colors-grey-1000);
+}
+
+.group[data-disabled] :is(input, textarea) {
+  color: var(--colors-grey-500);
+}
+
+.adornment {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  padding-inline: 0.25rem;
+}
+
+.adornment:first-child {
+  grid-column: 1;
+}
+
+.adornment:last-child {
+  grid-column: 3;
+}
+

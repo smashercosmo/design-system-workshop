@@ -4,8 +4,8 @@
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import React from "@vitejs/plugin-react";
-import UnoCSS from "unocss/vite";
 import { defineConfig } from "vite";
+import svgr from "vite-plugin-svgr";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
@@ -17,10 +17,19 @@ export default defineConfig(() => {
     },
     plugins: [
       React(),
+      svgr({
+        svgrOptions: {
+          svgProps: {
+            "aria-hidden": "true",
+            focusable: "false",
+          },
+        },
+      }),
     ],
     resolve: {
       alias: {
         "@": resolve(__dirname, "./src"),
+        "@icons": resolve(__dirname, "./src/assets/icons"),
       },
     },
   };

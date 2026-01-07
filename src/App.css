@@ -18,6 +18,7 @@ body {
     --colors-grey-800: light-dark(oklch(0.3847 0.0136 256.76), oklch(calc(var(--dark-grey-shift) - 0.3847) 0.0136 256.76)); /* #3f444b */
     --colors-grey-900: light-dark(oklch(0.3241 0.0098 260.71), oklch(calc(var(--dark-grey-shift) - 0.3241) 0.0098 260.71)); /* #313439 */
     --colors-grey-1000: light-dark(oklch(0.15 0.01 240), oklch(calc(var(--dark-grey-shift) - 0.2 - 0.15) 0.01 240)); /* ≈ #0c121a */
+    --colors-brand-main: light-dark(oklch(0.4803 0.1192 259.96), oklch(0.6803 0.1192 259.96)); /* #335ca0 */
   }
 }
 

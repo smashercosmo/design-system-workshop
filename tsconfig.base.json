@@ -9,6 +9,7 @@
     "noEmit": true,
     "paths": {
       "@/*": ["./src/*"],
+      "@icons/*": ["./src/assets/icons/*"]
     },
 
     /* Linting */
